@@ -1,0 +1,10 @@
+env: "dev"
+
+http_server:
+  address: "localhost:5050"
+
+database_url: "host=your_host user=your_user password=your_password dbname=your_db_name port=your_port"
+
+jwt_config:
+  access_expiry_hours: 5
+  refresh_expiry_days: 5
